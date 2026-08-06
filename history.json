@@ -1,0 +1,8 @@
+[
+    {
+        "task": "Sentiment Analysis",
+        "input": "i love ai",
+        "output": "POSITIVE",
+        "confidence": 0.9998
+    }
+]
