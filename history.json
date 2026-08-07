@@ -1,8 +1,14 @@
 [
     {
-        "task": "Sentiment Analysis",
-        "input": "i love ai",
-        "output": "POSITIVE",
-        "confidence": 0.9998
+        "task": "Question Answering",
+        "context": "Pakistan is located in South Asia. Islamabad is the capital of Pakistan",
+        "question": "What is the capital of Pakistan?",
+        "answer": "Islamabad",
+        "confidence": 0.998
+    },
+    {
+        "task": "Translation",
+        "input": "Hello, how are you?",
+        "output": "Bonjour, comment allez-vous ?"
     }
 ]
